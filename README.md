@@ -1,33 +1,90 @@
 # Shankar Gupta — Developer Portfolio
 
-> B.Tech CSE (AI & ML) Student | K.R. Mangalam University, Gurugram
+**B.Tech CSE (AI & ML) Student | K.R. Mangalam University, Gurugram**
 
----
+Welcome to my Beginner Developer Ecosystem Portfolio! This repository showcases the technical skills and practical knowledge I have acquired throughout my first semester.
 
-## Repository Index
+## Repository Structure
 
-| Repository | Description | Tech Stack | Status |
-|---|---|---|---|
-| [CSE103 Lab](https://github.com/shankargupta08/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [Developer Portfolio](https://github.com/shankargupta08/developer-portfolio) | Central portfolio index | Markdown | Active |
+```text
+DeveloperPortfolio/
+│
+├── Linux/
+│   ├── linux_commands.md
+│   └── system_info.txt
+│
+├── ShellScripts/
+│   ├── backup.sh
+│   ├── file_manager.sh
+│   └── system_monitor.sh
+│
+├── API/
+│   ├── api_response.json
+│   └── api_script.py
+│
+├── Portfolio/
+│   ├── my_resume_v1.pdf
+│   └── LEARNING_ROADMAP.md
+│
+├── Screenshots/
+│   ├── linkedin_profile.png
+│   └── github_profile.png
+│
+└── README.md
+```
 
----
+## Lab Work
 
-## Current Skills
+### Q1 — Linux Commands and System Documentation
+- Practiced basic Linux commands.
+- Collected system information.
+- Documented command outputs.
 
-- Python — 50%
-- Linux / Bash — 40%
-- Git / GitHub — 50%
+### Q2 — Shell Scripting and Automation
+- Created a backup script.
+- Developed a file manager script.
+- Created a system monitoring script.
 
----
+### Q3 — Git, GitHub and API Interaction
+- Retrieved data using a REST API.
+- Saved API response in JSON format.
+- Developed a Python script to fetch and display API data.
 
-## Learning Roadmap
+### Q4 — Professional Developer Portfolio
+- Created a professional resume.
+- Prepared a six-semester learning roadmap.
+- Maintained LinkedIn and GitHub profile evidence.
 
-Currently learning Python, Linux, Git, HTML, CSS and JavaScript.
+## Technical Skills
+
+- Python
+- Linux
+- Bash Scripting
+- Git and GitHub
+- HTML
+- CSS
+- JavaScript
+- REST API
+- Markdown
 
 ## Projects
 
-- API
-- Linux
-- Portfolio
-- Shell Scripts
+- Personal Developer Portfolio Website
+- API Data Fetching Project
+- Quiz Master Game
+- Student Smart Management System (planned)
+
+## Learning Roadmap
+
+My goal is to become an AI Engineer. I plan to develop my programming, problem-solving, software development and AI/ML skills throughout my undergraduate journey.
+
+See [My Learning Roadmap](Portfolio/LEARNING_ROADMAP.md).
+
+## Connect With Me
+
+- **GitHub:** https://github.com/shankargupta08
+- **University:** K.R. Mangalam University, Gurugram
+
+---
+
+*This repository is created as part of my Beginner Developer Ecosystem Portfolio Capstone Project.*
